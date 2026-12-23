@@ -1,34 +1,34 @@
 {
   "benchmarks": {
     "brent": {
-      "changePercent": -3.1202,
-      "price": 88.49,
+      "changePercent": -0.0791,
+      "price": 88.38,
       "sentiment": "bearish",
       "symbol": "BZ=F"
     },
     "eventRiskFlag": "HIGH",
     "isWeekendClosed": false,
-    "priceDivergencePct": 0.0984,
+    "priceDivergencePct": 0.1293,
     "primary": {
-      "changePercent": -3.5689,
-      "price": 81.33,
+      "changePercent": -0.1107,
+      "price": 81.2,
       "sentiment": "bearish",
       "symbol": "CL=F"
     },
     "secondary": {
-      "changePercent": -3.1202,
-      "price": 88.49,
+      "changePercent": -0.0791,
+      "price": 88.38,
       "sentiment": "bearish",
       "symbol": "BZ=F"
     },
     "wti": {
-      "changePercent": -3.5689,
-      "price": 81.33,
+      "changePercent": -0.1107,
+      "price": 81.2,
       "sentiment": "bearish",
       "symbol": "CL=F"
     }
   },
-  "capturedAt": "2026-12-23T19:51:44Z",
+  "capturedAt": "2026-12-23T23:51:21Z",
   "defaultSelectedTicker": "OIL",
   "instrument": {
     "assetClass": "commodities",
@@ -37,49 +37,49 @@
     "symbol": "OIL"
   },
   "quote": {
-    "ask": 81.26,
-    "bid": 81.24,
-    "dailyChangePercent": -3.765,
-    "mid": 81.25,
-    "monthlyChangePercent": -1.1656,
-    "spread": 0.02,
-    "spreadPct": 0.0246,
-    "weeklyChangePercent": 0.1628
+    "ask": 81.1,
+    "bid": 81.09,
+    "dailyChangePercent": -0.0234,
+    "mid": 81.095,
+    "monthlyChangePercent": -1.3493,
+    "spread": 0.01,
+    "spreadPct": 0.0123,
+    "weeklyChangePercent": -0.0234
   },
   "regime": {
     "direction": "bearish",
-    "durationHours": 9.0,
-    "netChangePercent": -0.5503
+    "durationHours": 2.66,
+    "netChangePercent": -0.2825
   },
   "sentiment": {
     "assessmentProvider": "copilot_llm",
     "dominantDirection": "bearish",
     "isFallbackSentiment": false,
-    "netSentimentScore": -0.2455,
+    "netSentimentScore": -0.3218,
     "recent24h": {
-      "bearish": 75,
-      "bullish": 34,
+      "bearish": 84,
+      "bullish": 28,
       "mixed": 4,
-      "neutral": 53,
-      "total": 167,
+      "neutral": 57,
+      "total": 174,
       "unclear": 1
     },
-    "totalStories": 167
+    "totalStories": 174
   },
-  "snapshotId": "snap_oil_17_20261223T195144Z",
+  "snapshotId": "snap_oil_17_20261223T235121Z",
   "technicals": {
-    "adx14": 24.74,
-    "atr14": 0.4469,
+    "adx14": 19.8,
+    "atr14": 0.446,
     "atrPct": 0.55,
-    "ema20": 81.2304,
-    "ema50": 81.6913,
+    "ema20": 81.1651,
+    "ema50": 81.4858,
     "htfTimeframe": "4h",
     "htfTrendAlignment": "bearish",
-    "nearestResistance": 81.9203,
+    "nearestResistance": 81.764,
     "nearestSupport": 80.67,
-    "rsi14": 47.81,
-    "rvol": 1.24,
-    "sma200": 82.5025,
+    "rsi14": 44.48,
+    "rvol": 0.51,
+    "sma200": 82.4976,
     "timeframe": "15m",
     "trendAlignment": "bearish"
   },
@@ -87,34 +87,34 @@
     "AMD": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.7169,
-          "price": 479.05,
+          "changePercent": 2.5187,
+          "price": 487.62,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.024,
+        "priceDivergencePct": 0.0246,
         "primary": {
-          "changePercent": 0.7169,
-          "price": 479.05,
+          "changePercent": 2.5187,
+          "price": 487.62,
           "sentiment": "bullish",
           "symbol": "AMD"
         },
         "secondary": {
-          "changePercent": 0.7169,
-          "price": 479.05,
+          "changePercent": 2.5187,
+          "price": 487.62,
           "sentiment": "bullish",
           "symbol": "AMD"
         },
         "wti": {
-          "changePercent": 0.7169,
-          "price": 479.05,
+          "changePercent": 2.5187,
+          "price": 487.62,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1832,
@@ -122,95 +122,95 @@
         "symbol": "AMD"
       },
       "quote": {
-        "ask": 479.28,
-        "bid": 479.05,
-        "dailyChangePercent": 0.7422,
-        "mid": 479.165,
-        "monthlyChangePercent": 12.0132,
-        "spread": 0.23,
-        "spreadPct": 0.048,
-        "weeklyChangePercent": -6.5654
+        "ask": 487.99,
+        "bid": 487.01,
+        "dailyChangePercent": -0.1251,
+        "mid": 487.5,
+        "monthlyChangePercent": 13.8459,
+        "spread": 0.98,
+        "spreadPct": 0.2008,
+        "weeklyChangePercent": -5.0367
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 2.2,
-        "netChangePercent": 0.6805
+        "durationHours": 3.35,
+        "netChangePercent": 2.4817
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.1406,
+        "netSentimentScore": -0.0538,
         "recent24h": {
-          "bearish": 41,
-          "bullish": 23,
-          "mixed": 3,
-          "neutral": 60,
-          "total": 170,
+          "bearish": 31,
+          "bullish": 21,
+          "mixed": 4,
+          "neutral": 129,
+          "total": 186,
           "unclear": 1
         },
-        "totalStories": 170
+        "totalStories": 186
       },
-      "snapshotId": "snap_amd_1832_20261223T195144Z",
+      "snapshotId": "snap_amd_1832_20261223T235121Z",
       "technicals": {
-        "adx14": 22.44,
-        "atr14": 3.2471,
-        "atrPct": 0.6777,
-        "ema20": 476.638,
-        "ema50": 474.529,
+        "adx14": 50.61,
+        "atr14": 3.228,
+        "atrPct": 0.6622,
+        "ema20": 484.9026,
+        "ema50": 480.2643,
         "htfTimeframe": "4h",
-        "htfTrendAlignment": "bearish",
-        "nearestResistance": 479.545,
-        "nearestSupport": 475.64,
-        "rsi14": 61.35,
-        "rvol": 0.72,
-        "sma200": 479.9749,
+        "htfTrendAlignment": "bullish",
+        "nearestResistance": 487.62,
+        "nearestSupport": 482.658,
+        "rsi14": 65.0,
+        "rvol": 1.11,
+        "sma200": 478.8407,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
-        "action": "hold",
+        "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.12,
-        "direction": "neutral",
+        "convictionScore": 0.5624,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 200.0,
-        "suggestedLeverage": 1,
-        "suggestedStopLossRate": 471.05,
-        "suggestedTakeProfitRate": 490.53
+        "suggestedAmountUsd": 350.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 479.92,
+        "suggestedTakeProfitRate": 499.29
       }
     },
     "AMZN": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.2474,
-          "price": 272.155,
-          "sentiment": "bearish",
+          "changePercent": 0.1503,
+          "price": 273.24,
+          "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0331,
+        "priceDivergencePct": 0.0933,
         "primary": {
-          "changePercent": -0.2474,
-          "price": 272.155,
-          "sentiment": "bearish",
+          "changePercent": 0.1503,
+          "price": 273.24,
+          "sentiment": "bullish",
           "symbol": "AMZN"
         },
         "secondary": {
-          "changePercent": -0.2474,
-          "price": 272.155,
-          "sentiment": "bearish",
+          "changePercent": 0.1503,
+          "price": 273.24,
+          "sentiment": "bullish",
           "symbol": "AMZN"
         },
         "wti": {
-          "changePercent": -0.2474,
-          "price": 272.155,
-          "sentiment": "bearish",
+          "changePercent": 0.1503,
+          "price": 273.24,
+          "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1005,
@@ -218,95 +218,95 @@
         "symbol": "AMZN"
       },
       "quote": {
-        "ask": 272.25,
-        "bid": 272.24,
-        "dailyChangePercent": -0.2163,
-        "mid": 272.245,
-        "monthlyChangePercent": 5.2176,
-        "spread": 0.01,
-        "spreadPct": 0.0037,
-        "weeklyChangePercent": 2.973
+        "ask": 273.67,
+        "bid": 273.32,
+        "dailyChangePercent": 0.0293,
+        "mid": 273.495,
+        "monthlyChangePercent": 5.635,
+        "spread": 0.35,
+        "spreadPct": 0.1279,
+        "weeklyChangePercent": 3.3815
       },
       "regime": {
-        "direction": "bearish",
-        "durationHours": 4.88,
-        "netChangePercent": -0.1797
+        "direction": "bullish",
+        "durationHours": 0.0,
+        "netChangePercent": 0.1503
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.2208,
+        "netSentimentScore": 0.1818,
         "recent24h": {
           "bearish": 15,
-          "bullish": 49,
-          "mixed": 8,
-          "neutral": 81,
-          "total": 154,
+          "bullish": 37,
+          "mixed": 7,
+          "neutral": 61,
+          "total": 121,
           "unclear": 1
         },
-        "totalStories": 154
+        "totalStories": 121
       },
-      "snapshotId": "snap_amzn_1005_20261223T195144Z",
+      "snapshotId": "snap_amzn_1005_20261223T235121Z",
       "technicals": {
-        "adx14": 28.26,
-        "atr14": 0.6978,
-        "atrPct": 0.2563,
-        "ema20": 271.9525,
-        "ema50": 272.1572,
+        "adx14": 24.84,
+        "atr14": 0.679,
+        "atrPct": 0.2483,
+        "ema20": 273.0086,
+        "ema50": 272.6608,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 272.93,
-        "nearestSupport": 271.1982,
-        "rsi14": 54.16,
-        "rvol": 0.7,
-        "sma200": 271.0558,
+        "nearestResistance": 274.15,
+        "nearestSupport": 272.83,
+        "rsi14": 59.21,
+        "rvol": 0.2,
+        "sma200": 271.4012,
         "timeframe": "15m",
-        "trendAlignment": "bearish"
+        "trendAlignment": "bullish"
       },
       "upstreamSignal": {
-        "action": "hold",
+        "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.12,
-        "direction": "neutral",
+        "convictionScore": 0.9564,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 200.0,
-        "suggestedLeverage": 1,
-        "suggestedStopLossRate": 270.5,
-        "suggestedTakeProfitRate": 274.69
+        "suggestedAmountUsd": 500.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 271.97,
+        "suggestedTakeProfitRate": 276.05
       }
     },
     "ARM": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.8176,
-          "price": 185.6,
-          "sentiment": "bearish",
+          "changePercent": 0.2512,
+          "price": 187.6,
+          "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0404,
+        "priceDivergencePct": 0.5011,
         "primary": {
-          "changePercent": -0.8176,
-          "price": 185.6,
-          "sentiment": "bearish",
+          "changePercent": 0.2512,
+          "price": 187.6,
+          "sentiment": "bullish",
           "symbol": "ARM"
         },
         "secondary": {
-          "changePercent": -0.8176,
-          "price": 185.6,
-          "sentiment": "bearish",
+          "changePercent": 0.2512,
+          "price": 187.6,
+          "sentiment": "bullish",
           "symbol": "ARM"
         },
         "wti": {
-          "changePercent": -0.8176,
-          "price": 185.6,
-          "sentiment": "bearish",
+          "changePercent": 0.2512,
+          "price": 187.6,
+          "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1365,
@@ -314,95 +314,95 @@
         "symbol": "ARM"
       },
       "quote": {
-        "ask": 185.56,
-        "bid": 185.49,
-        "dailyChangePercent": -0.8764,
-        "mid": 185.525,
-        "monthlyChangePercent": 8.2711,
-        "spread": 0.07,
-        "spreadPct": 0.0377,
-        "weeklyChangePercent": -4.9987
+        "ask": 188.71,
+        "bid": 188.37,
+        "dailyChangePercent": 0.4104,
+        "mid": 188.54,
+        "monthlyChangePercent": 9.9521,
+        "spread": 0.34,
+        "spreadPct": 0.1802,
+        "weeklyChangePercent": -3.5237
       },
       "regime": {
-        "direction": "bearish",
-        "durationHours": 4.98,
-        "netChangePercent": -0.8047
+        "direction": "bullish",
+        "durationHours": 0.0,
+        "netChangePercent": 0.2512
       },
       "sentiment": {
-        "assessmentProvider": "copilot_llm",
+        "assessmentProvider": "antigravity_lesser_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0556,
+        "netSentimentScore": 0.0769,
         "recent24h": {
-          "bearish": 5,
+          "bearish": 4,
           "bullish": 8,
-          "mixed": 1,
-          "neutral": 38,
-          "total": 54,
-          "unclear": 2
+          "mixed": 0,
+          "neutral": 39,
+          "total": 52,
+          "unclear": 1
         },
-        "totalStories": 54
+        "totalStories": 52
       },
-      "snapshotId": "snap_arm_1365_20261223T195144Z",
+      "snapshotId": "snap_arm_1365_20261223T235121Z",
       "technicals": {
-        "adx14": 13.22,
-        "atr14": 1.3001,
-        "atrPct": 0.7008,
-        "ema20": 185.1521,
-        "ema50": 185.3354,
+        "adx14": 36.11,
+        "atr14": 1.277,
+        "atrPct": 0.6773,
+        "ema20": 187.4604,
+        "ema50": 186.5504,
         "htfTimeframe": "4h",
-        "htfTrendAlignment": "bearish",
-        "nearestResistance": 187.4752,
-        "nearestSupport": 183.5748,
-        "rsi14": 53.79,
-        "rvol": 0.78,
-        "sma200": 188.0356,
+        "htfTrendAlignment": "bullish",
+        "nearestResistance": 189.02,
+        "nearestSupport": 187.13,
+        "rsi14": 64.62,
+        "rvol": 2.92,
+        "sma200": 187.4237,
         "timeframe": "15m",
-        "trendAlignment": "bearish"
+        "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
-        "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.5622,
-        "direction": "sellShort",
+        "assessmentProvider": "antigravity_lesser_llm",
+        "convictionScore": 0.8754,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 350.0,
+        "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 188.74,
-        "suggestedTakeProfitRate": 180.94
+        "suggestedStopLossRate": 185.52,
+        "suggestedTakeProfitRate": 193.18
       }
     },
     "ASML": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.6719,
-          "price": 1359.07,
+          "changePercent": 1.1119,
+          "price": 1365.01,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
-        "eventRiskFlag": "HIGH",
+        "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0357,
+        "priceDivergencePct": 0.5663,
         "primary": {
-          "changePercent": 0.6719,
-          "price": 1359.07,
+          "changePercent": 1.1119,
+          "price": 1365.01,
           "sentiment": "bullish",
           "symbol": "ASML"
         },
         "secondary": {
-          "changePercent": 0.6719,
-          "price": 1359.07,
+          "changePercent": 1.1119,
+          "price": 1365.01,
           "sentiment": "bullish",
           "symbol": "ASML"
         },
         "wti": {
-          "changePercent": 0.6719,
-          "price": 1359.07,
+          "changePercent": 1.1119,
+          "price": 1365.01,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 4244,
@@ -410,49 +410,49 @@
         "symbol": "ASML"
       },
       "quote": {
-        "ask": 1358.77,
-        "bid": 1358.4,
-        "dailyChangePercent": 0.6222,
-        "mid": 1358.585,
-        "monthlyChangePercent": 3.2117,
-        "spread": 0.37,
-        "spreadPct": 0.0272,
-        "weeklyChangePercent": -5.3004
+        "ask": 1374.48,
+        "bid": 1371.0,
+        "dailyChangePercent": 0.4388,
+        "mid": 1372.74,
+        "monthlyChangePercent": 4.169,
+        "spread": 3.48,
+        "spreadPct": 0.2532,
+        "weeklyChangePercent": -4.422
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 1.48,
-        "netChangePercent": 0.6197
+        "durationHours": 2.65,
+        "netChangePercent": 1.0879
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.2963,
+        "netSentimentScore": -0.1721,
         "recent24h": {
-          "bearish": 37,
-          "bullish": 5,
-          "mixed": 0,
-          "neutral": 65,
-          "total": 110,
+          "bearish": 29,
+          "bullish": 8,
+          "mixed": 1,
+          "neutral": 83,
+          "total": 122,
           "unclear": 1
         },
-        "totalStories": 110
+        "totalStories": 122
       },
-      "snapshotId": "snap_asml_4244_20261223T195144Z",
+      "snapshotId": "snap_asml_4244_20261223T235121Z",
       "technicals": {
-        "adx14": 42.01,
-        "atr14": 6.304,
-        "atrPct": 0.464,
-        "ema20": 1350.8126,
-        "ema50": 1346.4779,
+        "adx14": 61.16,
+        "atr14": 6.2261,
+        "atrPct": 0.4536,
+        "ema20": 1366.5297,
+        "ema50": 1357.4716,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 1358.94,
-        "nearestSupport": 1350.0,
-        "rsi14": 68.69,
-        "rvol": 1.68,
-        "sma200": 1355.7627,
+        "nearestResistance": 1375.34,
+        "nearestSupport": 1363.4008,
+        "rsi14": 64.07,
+        "rvol": 2.23,
+        "sma200": 1353.5945,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
@@ -464,41 +464,41 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 200.0,
         "suggestedLeverage": 1,
-        "suggestedStopLossRate": 1342.83,
-        "suggestedTakeProfitRate": 1380.65
+        "suggestedStopLossRate": 1357.17,
+        "suggestedTakeProfitRate": 1394.53
       }
     },
     "CAT": {
       "benchmarks": {
         "brent": {
-          "changePercent": 1.8491,
-          "price": 584.94,
+          "changePercent": 2.1034,
+          "price": 586.4,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0154,
+        "priceDivergencePct": 0.2609,
         "primary": {
-          "changePercent": 1.8491,
-          "price": 584.94,
+          "changePercent": 2.1034,
+          "price": 586.4,
           "sentiment": "bullish",
           "symbol": "CAT"
         },
         "secondary": {
-          "changePercent": 1.8491,
-          "price": 584.94,
+          "changePercent": 2.1034,
+          "price": 586.4,
           "sentiment": "bullish",
           "symbol": "CAT"
         },
         "wti": {
-          "changePercent": 1.8491,
-          "price": 584.94,
+          "changePercent": 2.1034,
+          "price": 586.4,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1012,
@@ -506,95 +506,95 @@
         "symbol": "CAT"
       },
       "quote": {
-        "ask": 584.9,
-        "bid": 584.8,
-        "dailyChangePercent": 1.8248,
-        "mid": 584.85,
-        "monthlyChangePercent": 2.1877,
-        "spread": 0.1,
-        "spreadPct": 0.0171,
-        "weeklyChangePercent": 2.3971
+        "ask": 588.83,
+        "bid": 587.03,
+        "dailyChangePercent": 0.1074,
+        "mid": 587.93,
+        "monthlyChangePercent": 2.5774,
+        "spread": 1.8,
+        "spreadPct": 0.3057,
+        "weeklyChangePercent": 2.7876
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 3.77,
-        "netChangePercent": 1.6703
+        "durationHours": 4.92,
+        "netChangePercent": 1.9241
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.1449,
+        "netSentimentScore": -0.087,
         "recent24h": {
-          "bearish": 15,
+          "bearish": 11,
           "bullish": 5,
           "mixed": 0,
-          "neutral": 48,
+          "neutral": 52,
           "total": 69,
           "unclear": 1
         },
         "totalStories": 69
       },
-      "snapshotId": "snap_cat_1012_20261223T195144Z",
+      "snapshotId": "snap_cat_1012_20261223T235121Z",
       "technicals": {
-        "adx14": 40.96,
-        "atr14": 3.202,
-        "atrPct": 0.5475,
-        "ema20": 579.7283,
-        "ema50": 575.1606,
+        "adx14": 56.53,
+        "atr14": 3.0578,
+        "atrPct": 0.5201,
+        "ema20": 585.4072,
+        "ema50": 580.6124,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 584.9505,
-        "nearestSupport": 580.047,
-        "rsi14": 75.58,
-        "rvol": 1.11,
-        "sma200": 571.9669,
+        "nearestResistance": 588.38,
+        "nearestSupport": 583.3433,
+        "rsi14": 73.2,
+        "rvol": 0.2,
+        "sma200": 572.6798,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
-        "action": "hold",
+        "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.12,
-        "direction": "neutral",
+        "convictionScore": 0.5701,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 200.0,
-        "suggestedLeverage": 1,
-        "suggestedStopLossRate": 576.85,
-        "suggestedTakeProfitRate": 596.06
+        "suggestedAmountUsd": 350.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 581.19,
+        "suggestedTakeProfitRate": 599.53
       }
     },
     "COP": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.037,
-          "price": 135.29,
+          "changePercent": 0.0961,
+          "price": 135.37,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.037,
+        "priceDivergencePct": 0.2327,
         "primary": {
-          "changePercent": 0.037,
-          "price": 135.29,
+          "changePercent": 0.0961,
+          "price": 135.37,
           "sentiment": "bullish",
           "symbol": "COP"
         },
         "secondary": {
-          "changePercent": 0.037,
-          "price": 135.29,
+          "changePercent": 0.0961,
+          "price": 135.37,
           "sentiment": "bullish",
           "symbol": "COP"
         },
         "wti": {
-          "changePercent": 0.037,
-          "price": 135.29,
+          "changePercent": 0.0961,
+          "price": 135.37,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1510,
@@ -602,95 +602,95 @@
         "symbol": "COP"
       },
       "quote": {
-        "ask": 135.25,
-        "bid": 135.23,
-        "dailyChangePercent": -0.0074,
-        "mid": 135.24,
-        "monthlyChangePercent": -2.3469,
-        "spread": 0.02,
-        "spreadPct": 0.0148,
-        "weeklyChangePercent": 4.1753
+        "ask": 136.0,
+        "bid": 135.37,
+        "dailyChangePercent": 0.0,
+        "mid": 135.685,
+        "monthlyChangePercent": -2.2458,
+        "spread": 0.63,
+        "spreadPct": 0.4632,
+        "weeklyChangePercent": 4.2832
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 3.73,
-        "netChangePercent": 0.037
+        "durationHours": 4.88,
+        "netChangePercent": 0.0591
       },
       "sentiment": {
-        "assessmentProvider": "copilot_llm",
+        "assessmentProvider": "antigravity_lesser_llm",
         "dominantDirection": "neutral",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0222,
+        "netSentimentScore": 0.0213,
         "recent24h": {
           "bearish": 3,
           "bullish": 4,
           "mixed": 0,
-          "neutral": 36,
-          "total": 45,
+          "neutral": 38,
+          "total": 47,
           "unclear": 2
         },
-        "totalStories": 45
+        "totalStories": 47
       },
-      "snapshotId": "snap_cop_1510_20261223T195144Z",
+      "snapshotId": "snap_cop_1510_20261223T235121Z",
       "technicals": {
-        "adx14": 17.51,
-        "atr14": 0.7434,
-        "atrPct": 0.5497,
-        "ema20": 135.3046,
-        "ema50": 134.7357,
+        "adx14": 15.5,
+        "atr14": 0.71,
+        "atrPct": 0.5233,
+        "ema20": 135.3496,
+        "ema50": 134.963,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
         "nearestResistance": 135.89,
-        "nearestSupport": 134.57,
-        "rsi14": 51.41,
-        "rvol": 0.61,
-        "sma200": 132.4839,
+        "nearestSupport": 135.24,
+        "rsi14": 53.08,
+        "rvol": 0.2,
+        "sma200": 132.8778,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
-        "assessmentProvider": "copilot_llm",
+        "assessmentProvider": "antigravity_lesser_llm",
         "convictionScore": 0.4,
         "direction": "buy",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 350.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 133.39,
-        "suggestedTakeProfitRate": 137.85
+        "suggestedStopLossRate": 134.22,
+        "suggestedTakeProfitRate": 138.49
       }
     },
     "CRWD": {
       "benchmarks": {
         "brent": {
-          "changePercent": 1.1678,
-          "price": 256.42,
+          "changePercent": 1.4243,
+          "price": 257.07,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0058,
+        "priceDivergencePct": 0.105,
         "primary": {
-          "changePercent": 1.1678,
-          "price": 256.42,
+          "changePercent": 1.4243,
+          "price": 257.07,
           "sentiment": "bullish",
           "symbol": "CRWD"
         },
         "secondary": {
-          "changePercent": 1.1678,
-          "price": 256.42,
+          "changePercent": 1.4243,
+          "price": 257.07,
           "sentiment": "bullish",
           "symbol": "CRWD"
         },
         "wti": {
-          "changePercent": 1.1678,
-          "price": 256.42,
+          "changePercent": 1.4243,
+          "price": 257.07,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 5506,
@@ -698,95 +698,95 @@
         "symbol": "CRWD"
       },
       "quote": {
-        "ask": 256.48,
-        "bid": 256.39,
-        "dailyChangePercent": 1.156,
-        "mid": 256.435,
-        "monthlyChangePercent": 8.9908,
-        "spread": 0.09,
-        "spreadPct": 0.0351,
-        "weeklyChangePercent": 0.4899
+        "ask": 257.61,
+        "bid": 257.07,
+        "dailyChangePercent": 0.0,
+        "mid": 257.34,
+        "monthlyChangePercent": 9.2799,
+        "spread": 0.54,
+        "spreadPct": 0.2096,
+        "weeklyChangePercent": 0.7564
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 5.03,
-        "netChangePercent": 0.7267
+        "durationHours": 5.5,
+        "netChangePercent": 0.5122
       },
       "sentiment": {
-        "assessmentProvider": "copilot_llm",
+        "assessmentProvider": "antigravity_lesser_llm",
         "dominantDirection": "neutral",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0638,
+        "netSentimentScore": 0.0455,
         "recent24h": {
           "bearish": 3,
-          "bullish": 6,
-          "mixed": 1,
-          "neutral": 33,
-          "total": 47,
+          "bullish": 5,
+          "mixed": 0,
+          "neutral": 32,
+          "total": 44,
           "unclear": 4
         },
-        "totalStories": 47
+        "totalStories": 44
       },
-      "snapshotId": "snap_crwd_5506_20261223T195144Z",
+      "snapshotId": "snap_crwd_5506_20261223T235121Z",
       "technicals": {
-        "adx14": 18.99,
-        "atr14": 1.6161,
-        "atrPct": 0.6302,
-        "ema20": 256.0337,
-        "ema50": 255.318,
+        "adx14": 15.71,
+        "atr14": 1.5658,
+        "atrPct": 0.6085,
+        "ema20": 256.8039,
+        "ema50": 256.0808,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
         "nearestResistance": 257.825,
-        "nearestSupport": 254.0109,
-        "rsi14": 54.18,
-        "rvol": 0.56,
-        "sma200": 253.7775,
+        "nearestSupport": 255.345,
+        "rsi14": 54.27,
+        "rvol": 0.21,
+        "sma200": 253.8252,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
-        "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.958,
+        "assessmentProvider": "antigravity_lesser_llm",
+        "convictionScore": 0.9673,
         "direction": "buy",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 252.44,
-        "suggestedTakeProfitRate": 262.14
+        "suggestedStopLossRate": 253.7,
+        "suggestedTakeProfitRate": 263.09
       }
     },
     "GOOGL": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.2984,
-          "price": 289.055,
+          "changePercent": -0.1725,
+          "price": 289.42,
           "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0052,
+        "priceDivergencePct": 0.133,
         "primary": {
-          "changePercent": -0.2984,
-          "price": 289.055,
+          "changePercent": -0.1725,
+          "price": 289.42,
           "sentiment": "bearish",
           "symbol": "GOOGL"
         },
         "secondary": {
-          "changePercent": -0.2984,
-          "price": 289.055,
+          "changePercent": -0.1725,
+          "price": 289.42,
           "sentiment": "bearish",
           "symbol": "GOOGL"
         },
         "wti": {
-          "changePercent": -0.2984,
-          "price": 289.055,
+          "changePercent": -0.1725,
+          "price": 289.42,
           "sentiment": "bearish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 6434,
@@ -794,51 +794,51 @@
         "symbol": "GOOGL"
       },
       "quote": {
-        "ask": 289.08,
-        "bid": 289.06,
-        "dailyChangePercent": -0.2966,
-        "mid": 289.07,
-        "monthlyChangePercent": -2.0667,
-        "spread": 0.02,
-        "spreadPct": 0.0069,
-        "weeklyChangePercent": 2.3257
+        "ask": 289.96,
+        "bid": 289.65,
+        "dailyChangePercent": 0.0795,
+        "mid": 289.805,
+        "monthlyChangePercent": -1.8668,
+        "spread": 0.31,
+        "spreadPct": 0.1069,
+        "weeklyChangePercent": 2.5346
       },
       "regime": {
         "direction": "bearish",
-        "durationHours": 4.88,
-        "netChangePercent": -0.2244
+        "durationHours": 5.53,
+        "netChangePercent": 0.5629
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.044,
+        "netSentimentScore": 0.0395,
         "recent24h": {
-          "bearish": 28,
-          "bullish": 35,
+          "bearish": 25,
+          "bullish": 31,
           "mixed": 5,
           "neutral": 90,
-          "total": 159,
+          "total": 152,
           "unclear": 1
         },
-        "totalStories": 159
+        "totalStories": 152
       },
-      "snapshotId": "snap_googl_6434_20261223T195144Z",
+      "snapshotId": "snap_googl_6434_20261223T235121Z",
       "technicals": {
-        "adx14": 36.28,
-        "atr14": 0.9426,
-        "atrPct": 0.3261,
-        "ema20": 288.9003,
-        "ema50": 289.4536,
+        "adx14": 20.24,
+        "atr14": 0.9077,
+        "atrPct": 0.3132,
+        "ema20": 289.6349,
+        "ema50": 289.5998,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 289.99,
-        "nearestSupport": 287.6561,
-        "rsi14": 50.03,
-        "rvol": 0.51,
-        "sma200": 289.8927,
+        "nearestResistance": 291.1666,
+        "nearestSupport": 288.4434,
+        "rsi14": 51.58,
+        "rvol": 0.86,
+        "sma200": 289.8766,
         "timeframe": "15m",
-        "trendAlignment": "bearish"
+        "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
@@ -848,41 +848,41 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 350.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 291.42,
-        "suggestedTakeProfitRate": 285.76
+        "suggestedStopLossRate": 291.92,
+        "suggestedTakeProfitRate": 286.47
       }
     },
     "GS": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.2046,
-          "price": 813.14,
+          "changePercent": 0.5089,
+          "price": 815.61,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
-        "eventRiskFlag": "MEDIUM",
+        "eventRiskFlag": "NONE",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0055,
+        "priceDivergencePct": 0.1551,
         "primary": {
-          "changePercent": 0.2046,
-          "price": 813.14,
+          "changePercent": 0.5089,
+          "price": 815.61,
           "sentiment": "bullish",
           "symbol": "GS"
         },
         "secondary": {
-          "changePercent": 0.2046,
-          "price": 813.14,
+          "changePercent": 0.5089,
+          "price": 815.61,
           "sentiment": "bullish",
           "symbol": "GS"
         },
         "wti": {
-          "changePercent": 0.2046,
-          "price": 813.14,
+          "changePercent": 0.5089,
+          "price": 815.61,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1467,
@@ -890,49 +890,49 @@
         "symbol": "GS"
       },
       "quote": {
-        "ask": 813.28,
-        "bid": 812.91,
-        "dailyChangePercent": 0.1762,
-        "mid": 813.095,
-        "monthlyChangePercent": -2.1215,
-        "spread": 0.37,
-        "spreadPct": 0.0455,
-        "weeklyChangePercent": -1.2164
+        "ask": 817.75,
+        "bid": 816.0,
+        "dailyChangePercent": 0.0478,
+        "mid": 816.875,
+        "monthlyChangePercent": -1.7495,
+        "spread": 1.75,
+        "spreadPct": 0.214,
+        "weeklyChangePercent": -0.8409
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 0.84,
-        "netChangePercent": 0.1737
+        "durationHours": 1.83,
+        "netChangePercent": 0.4891
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0323,
+        "netSentimentScore": 0.0364,
         "recent24h": {
           "bearish": 8,
-          "bullish": 11,
+          "bullish": 12,
           "mixed": 0,
-          "neutral": 71,
-          "total": 119,
-          "unclear": 3
+          "neutral": 88,
+          "total": 110,
+          "unclear": 2
         },
-        "totalStories": 119
+        "totalStories": 110
       },
-      "snapshotId": "snap_gs_1467_20261223T195144Z",
+      "snapshotId": "snap_gs_1467_20261223T235121Z",
       "technicals": {
-        "adx14": 22.98,
-        "atr14": 3.321,
-        "atrPct": 0.4084,
-        "ema20": 810.846,
-        "ema50": 810.0197,
+        "adx14": 17.99,
+        "atr14": 3.3198,
+        "atrPct": 0.4064,
+        "ema20": 814.6775,
+        "ema50": 812.6167,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 813.73,
-        "nearestSupport": 811.48,
-        "rsi14": 61.81,
-        "rvol": 0.65,
-        "sma200": 812.5852,
+        "nearestResistance": 817.22,
+        "nearestSupport": 811.8953,
+        "rsi14": 65.88,
+        "rvol": 0.2,
+        "sma200": 812.0898,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
@@ -944,41 +944,41 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 350.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 804.98,
-        "suggestedTakeProfitRate": 824.9
+        "suggestedStopLossRate": 809.45,
+        "suggestedTakeProfitRate": 829.37
       }
     },
     "HOOD": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.3652,
-          "price": 75.585,
+          "changePercent": 0.5975,
+          "price": 75.76,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0,
+        "priceDivergencePct": 0.3036,
         "primary": {
-          "changePercent": 0.3652,
-          "price": 75.585,
+          "changePercent": 0.5975,
+          "price": 75.76,
           "sentiment": "bullish",
           "symbol": "HOOD"
         },
         "secondary": {
-          "changePercent": 0.3652,
-          "price": 75.585,
+          "changePercent": 0.5975,
+          "price": 75.76,
           "sentiment": "bullish",
           "symbol": "HOOD"
         },
         "wti": {
-          "changePercent": 0.3652,
-          "price": 75.585,
+          "changePercent": 0.5975,
+          "price": 75.76,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 9272,
@@ -986,95 +986,95 @@
         "symbol": "HOOD"
       },
       "quote": {
-        "ask": 75.59,
-        "bid": 75.58,
-        "dailyChangePercent": 0.3585,
-        "mid": 75.585,
-        "monthlyChangePercent": 9.0463,
-        "spread": 0.01,
-        "spreadPct": 0.0132,
-        "weeklyChangePercent": 3.3361
+        "ask": 76.1,
+        "bid": 75.88,
+        "dailyChangePercent": 0.1584,
+        "mid": 75.99,
+        "monthlyChangePercent": 9.4792,
+        "spread": 0.22,
+        "spreadPct": 0.2891,
+        "weeklyChangePercent": 3.7462
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 2.2,
-        "netChangePercent": 0.1126
+        "durationHours": 3.38,
+        "netChangePercent": 0.4242
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.1129,
+        "netSentimentScore": 0.1385,
         "recent24h": {
           "bearish": 4,
-          "bullish": 11,
-          "mixed": 5,
-          "neutral": 39,
-          "total": 62,
+          "bullish": 13,
+          "mixed": 3,
+          "neutral": 42,
+          "total": 65,
           "unclear": 3
         },
-        "totalStories": 62
+        "totalStories": 65
       },
-      "snapshotId": "snap_hood_9272_20261223T195144Z",
+      "snapshotId": "snap_hood_9272_20261223T235121Z",
       "technicals": {
-        "adx14": 22.08,
-        "atr14": 0.481,
-        "atrPct": 0.6364,
-        "ema20": 75.5774,
-        "ema50": 75.7491,
+        "adx14": 13.93,
+        "atr14": 0.4677,
+        "atrPct": 0.6154,
+        "ema20": 75.8173,
+        "ema50": 75.7938,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 76.17,
+        "nearestResistance": 76.6915,
         "nearestSupport": 75.31,
-        "rsi14": 48.82,
-        "rvol": 1.0,
-        "sma200": 75.4926,
+        "rsi14": 52.49,
+        "rvol": 0.39,
+        "sma200": 75.536,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.9112,
+        "convictionScore": 0.9952,
         "direction": "buy",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 74.39,
-        "suggestedTakeProfitRate": 77.27
+        "suggestedStopLossRate": 74.93,
+        "suggestedTakeProfitRate": 77.74
       }
     },
     "INTC": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.2022,
-          "price": 56.985,
+          "changePercent": 1.987,
+          "price": 58.0,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0175,
+        "priceDivergencePct": 0.0345,
         "primary": {
-          "changePercent": 0.2022,
-          "price": 56.985,
+          "changePercent": 1.987,
+          "price": 58.0,
           "sentiment": "bullish",
           "symbol": "INTC"
         },
         "secondary": {
-          "changePercent": 0.2022,
-          "price": 56.985,
+          "changePercent": 1.987,
+          "price": 58.0,
           "sentiment": "bullish",
           "symbol": "INTC"
         },
         "wti": {
-          "changePercent": 0.2022,
-          "price": 56.985,
+          "changePercent": 1.987,
+          "price": 58.0,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1021,
@@ -1082,95 +1082,95 @@
         "symbol": "INTC"
       },
       "quote": {
-        "ask": 57.0,
-        "bid": 56.99,
-        "dailyChangePercent": 0.2112,
-        "mid": 56.995,
-        "monthlyChangePercent": -3.7329,
-        "spread": 0.01,
-        "spreadPct": 0.0175,
-        "weeklyChangePercent": -3.0781
+        "ask": 58.04,
+        "bid": 57.92,
+        "dailyChangePercent": -0.1379,
+        "mid": 57.98,
+        "monthlyChangePercent": -2.1622,
+        "spread": 0.12,
+        "spreadPct": 0.2068,
+        "weeklyChangePercent": -1.4966
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 0.35,
-        "netChangePercent": 0.037
+        "durationHours": 1.52,
+        "netChangePercent": 1.8169
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
-        "dominantDirection": "bearish",
+        "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.092,
+        "netSentimentScore": 0.0333,
         "recent24h": {
-          "bearish": 31,
-          "bullish": 23,
+          "bearish": 24,
+          "bullish": 27,
           "mixed": 4,
-          "neutral": 29,
-          "total": 87,
+          "neutral": 35,
+          "total": 90,
           "unclear": 0
         },
-        "totalStories": 87
+        "totalStories": 90
       },
-      "snapshotId": "snap_intc_1021_20261223T195144Z",
+      "snapshotId": "snap_intc_1021_20261223T235121Z",
       "technicals": {
-        "adx14": 14.19,
-        "atr14": 0.3643,
-        "atrPct": 0.6392,
-        "ema20": 56.5927,
-        "ema50": 56.4469,
+        "adx14": 45.86,
+        "atr14": 0.3654,
+        "atrPct": 0.6302,
+        "ema20": 57.6679,
+        "ema50": 57.1347,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 57.02,
-        "nearestSupport": 56.87,
-        "rsi14": 65.42,
-        "rvol": 0.82,
-        "sma200": 56.9473,
+        "nearestResistance": 58.0,
+        "nearestSupport": 57.4319,
+        "rsi14": 62.88,
+        "rvol": 1.03,
+        "sma200": 56.9075,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.4931,
+        "convictionScore": 0.9315,
         "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 350.0,
+        "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 56.09,
-        "suggestedTakeProfitRate": 58.28
+        "suggestedStopLossRate": 57.13,
+        "suggestedTakeProfitRate": 59.32
       }
     },
     "META": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.1503,
-          "price": 730.94,
+          "changePercent": -0.2486,
+          "price": 730.22,
           "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0185,
+        "priceDivergencePct": 0.0301,
         "primary": {
-          "changePercent": -0.1503,
-          "price": 730.94,
+          "changePercent": -0.2486,
+          "price": 730.22,
           "sentiment": "bearish",
           "symbol": "META"
         },
         "secondary": {
-          "changePercent": -0.1503,
-          "price": 730.94,
+          "changePercent": -0.2486,
+          "price": 730.22,
           "sentiment": "bearish",
           "symbol": "META"
         },
         "wti": {
-          "changePercent": -0.1503,
-          "price": 730.94,
+          "changePercent": -0.2486,
+          "price": 730.22,
           "sentiment": "bearish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1003,
@@ -1178,49 +1178,49 @@
         "symbol": "META"
       },
       "quote": {
-        "ask": 731.2,
-        "bid": 730.95,
-        "dailyChangePercent": -0.1489,
-        "mid": 731.075,
-        "monthlyChangePercent": 15.3883,
-        "spread": 0.25,
-        "spreadPct": 0.0342,
-        "weeklyChangePercent": 2.5952
+        "ask": 730.1,
+        "bid": 729.9,
+        "dailyChangePercent": -0.0438,
+        "mid": 730.0,
+        "monthlyChangePercent": 15.2225,
+        "spread": 0.2,
+        "spreadPct": 0.0274,
+        "weeklyChangePercent": 2.4479
       },
       "regime": {
         "direction": "bearish",
-        "durationHours": 2.02,
-        "netChangePercent": -0.1278
+        "durationHours": 3.17,
+        "netChangePercent": -0.2261
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.2836,
+        "netSentimentScore": 0.1864,
         "recent24h": {
-          "bearish": 10,
-          "bullish": 29,
-          "mixed": 4,
-          "neutral": 24,
-          "total": 67,
+          "bearish": 11,
+          "bullish": 22,
+          "mixed": 5,
+          "neutral": 21,
+          "total": 59,
           "unclear": 0
         },
-        "totalStories": 67
+        "totalStories": 59
       },
-      "snapshotId": "snap_meta_1003_20261223T195144Z",
+      "snapshotId": "snap_meta_1003_20261223T235121Z",
       "technicals": {
-        "adx14": 17.27,
-        "atr14": 2.3788,
-        "atrPct": 0.3254,
-        "ema20": 730.2935,
-        "ema50": 730.6514,
+        "adx14": 10.8,
+        "atr14": 2.2567,
+        "atrPct": 0.3091,
+        "ema20": 729.9654,
+        "ema50": 730.2869,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 733.57,
-        "nearestSupport": 727.5068,
-        "rsi14": 52.54,
-        "rvol": 0.41,
-        "sma200": 728.4698,
+        "nearestResistance": 732.055,
+        "nearestSupport": 726.615,
+        "rsi14": 48.89,
+        "rvol": 0.33,
+        "sma200": 729.0294,
         "timeframe": "15m",
         "trendAlignment": "bearish"
       },
@@ -1232,41 +1232,41 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 200.0,
         "suggestedLeverage": 1,
-        "suggestedStopLossRate": 725.13,
-        "suggestedTakeProfitRate": 739.4
+        "suggestedStopLossRate": 724.36,
+        "suggestedTakeProfitRate": 737.9
       }
     },
     "MRK": {
       "benchmarks": {
         "brent": {
-          "changePercent": 1.2703,
-          "price": 137.92,
+          "changePercent": 1.2409,
+          "price": 137.88,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "HIGH",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0109,
+        "priceDivergencePct": 0.3409,
         "primary": {
-          "changePercent": 1.2703,
-          "price": 137.92,
+          "changePercent": 1.2409,
+          "price": 137.88,
           "sentiment": "bullish",
           "symbol": "MRK"
         },
         "secondary": {
-          "changePercent": 1.2703,
-          "price": 137.92,
+          "changePercent": 1.2409,
+          "price": 137.88,
           "sentiment": "bullish",
           "symbol": "MRK"
         },
         "wti": {
-          "changePercent": 1.2703,
-          "price": 137.92,
+          "changePercent": 1.2409,
+          "price": 137.88,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1027,
@@ -1274,95 +1274,95 @@
         "symbol": "MRK"
       },
       "quote": {
-        "ask": 137.93,
-        "bid": 137.88,
-        "dailyChangePercent": 1.2409,
-        "mid": 137.905,
-        "monthlyChangePercent": -3.0107,
-        "spread": 0.05,
-        "spreadPct": 0.0363,
-        "weeklyChangePercent": 1.3674
+        "ask": 138.5,
+        "bid": 138.2,
+        "dailyChangePercent": 0.2321,
+        "mid": 138.35,
+        "monthlyChangePercent": -2.7856,
+        "spread": 0.3,
+        "spreadPct": 0.2166,
+        "weeklyChangePercent": 1.6027
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 5.01,
-        "netChangePercent": 0.1925
+        "durationHours": 5.42,
+        "netChangePercent": -0.1593
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.2826,
+        "netSentimentScore": 0.2821,
         "recent24h": {
           "bearish": 3,
-          "bullish": 16,
+          "bullish": 14,
           "mixed": 1,
-          "neutral": 26,
-          "total": 46,
+          "neutral": 21,
+          "total": 39,
           "unclear": 0
         },
-        "totalStories": 46
+        "totalStories": 39
       },
-      "snapshotId": "snap_mrk_1027_20261223T195144Z",
+      "snapshotId": "snap_mrk_1027_20261223T235121Z",
       "technicals": {
-        "adx14": 18.56,
-        "atr14": 0.7397,
-        "atrPct": 0.5364,
-        "ema20": 137.56,
-        "ema50": 136.8973,
+        "adx14": 13.22,
+        "atr14": 0.7139,
+        "atrPct": 0.516,
+        "ema20": 137.5867,
+        "ema50": 137.1947,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 138.1,
-        "nearestSupport": 137.2,
-        "rsi14": 60.05,
-        "rvol": 0.29,
-        "sma200": 135.8938,
+        "nearestResistance": 138.69,
+        "nearestSupport": 137.2792,
+        "rsi14": 67.27,
+        "rvol": 0.2,
+        "sma200": 136.0914,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 1.0,
+        "convictionScore": 0.9474,
         "direction": "buy",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 136.08,
-        "suggestedTakeProfitRate": 140.52
+        "suggestedStopLossRate": 136.72,
+        "suggestedTakeProfitRate": 141.0
       }
     },
     "MS": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.0299,
-          "price": 167.24,
-          "sentiment": "bearish",
+          "changePercent": 0.257,
+          "price": 167.72,
+          "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0688,
+        "priceDivergencePct": 0.2862,
         "primary": {
-          "changePercent": -0.0299,
-          "price": 167.24,
-          "sentiment": "bearish",
+          "changePercent": 0.257,
+          "price": 167.72,
+          "sentiment": "bullish",
           "symbol": "MS"
         },
         "secondary": {
-          "changePercent": -0.0299,
-          "price": 167.24,
-          "sentiment": "bearish",
+          "changePercent": 0.257,
+          "price": 167.72,
+          "sentiment": "bullish",
           "symbol": "MS"
         },
         "wti": {
-          "changePercent": -0.0299,
-          "price": 167.24,
-          "sentiment": "bearish",
+          "changePercent": 0.257,
+          "price": 167.72,
+          "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1976,
@@ -1370,95 +1370,95 @@
         "symbol": "MS"
       },
       "quote": {
-        "ask": 167.16,
-        "bid": 167.09,
-        "dailyChangePercent": -0.1076,
-        "mid": 167.125,
-        "monthlyChangePercent": -2.9164,
-        "spread": 0.07,
-        "spreadPct": 0.0419,
-        "weeklyChangePercent": -0.6539
+        "ask": 168.5,
+        "bid": 167.9,
+        "dailyChangePercent": 0.1073,
+        "mid": 168.2,
+        "monthlyChangePercent": -2.4574,
+        "spread": 0.6,
+        "spreadPct": 0.3561,
+        "weeklyChangePercent": -0.1843
       },
       "regime": {
-        "direction": "bearish",
-        "durationHours": 4.81,
-        "netChangePercent": 0.0239
+        "direction": "bullish",
+        "durationHours": 0.66,
+        "netChangePercent": 0.2181
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0723,
+        "netSentimentScore": 0.0625,
         "recent24h": {
           "bearish": 5,
           "bullish": 11,
           "mixed": 0,
-          "neutral": 67,
-          "total": 83,
+          "neutral": 80,
+          "total": 96,
           "unclear": 0
         },
-        "totalStories": 83
+        "totalStories": 96
       },
-      "snapshotId": "snap_ms_1976_20261223T195144Z",
+      "snapshotId": "snap_ms_1976_20261223T235121Z",
       "technicals": {
-        "adx14": 18.12,
-        "atr14": 0.7217,
-        "atrPct": 0.4318,
-        "ema20": 166.7286,
-        "ema50": 166.7896,
+        "adx14": 22.87,
+        "atr14": 0.7109,
+        "atrPct": 0.4227,
+        "ema20": 167.0536,
+        "ema50": 166.9498,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 167.37,
-        "nearestSupport": 166.0425,
-        "rsi14": 60.28,
-        "rvol": 0.52,
-        "sma200": 167.5922,
+        "nearestResistance": 168.3,
+        "nearestSupport": 167.29,
+        "rsi14": 65.88,
+        "rvol": 0.2,
+        "sma200": 167.6213,
         "timeframe": "15m",
-        "trendAlignment": "bearish"
+        "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.5708,
-        "direction": "sellShort",
+        "convictionScore": 0.8716,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 350.0,
+        "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 168.89,
-        "suggestedTakeProfitRate": 164.56
+        "suggestedStopLossRate": 166.72,
+        "suggestedTakeProfitRate": 170.99
       }
     },
     "MU": {
       "benchmarks": {
         "brent": {
-          "changePercent": -0.6388,
-          "price": 768.971,
+          "changePercent": -0.3728,
+          "price": 771.03,
           "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0538,
+        "priceDivergencePct": 0.2957,
         "primary": {
-          "changePercent": -0.6388,
-          "price": 768.971,
+          "changePercent": -0.3728,
+          "price": 771.03,
           "sentiment": "bearish",
           "symbol": "MU"
         },
         "secondary": {
-          "changePercent": -0.6388,
-          "price": 768.971,
+          "changePercent": -0.3728,
+          "price": 771.03,
           "sentiment": "bearish",
           "symbol": "MU"
         },
         "wti": {
-          "changePercent": -0.6388,
-          "price": 768.971,
+          "changePercent": -0.3728,
+          "price": 771.03,
           "sentiment": "bearish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1130,
@@ -1466,49 +1466,49 @@
         "symbol": "MU"
       },
       "quote": {
-        "ask": 769.48,
-        "bid": 769.29,
-        "dailyChangePercent": -0.584,
-        "mid": 769.385,
-        "monthlyChangePercent": 11.4322,
-        "spread": 0.19,
-        "spreadPct": 0.0247,
-        "weeklyChangePercent": -4.5854
+        "ask": 769.0,
+        "bid": 768.5,
+        "dailyChangePercent": -0.3281,
+        "mid": 768.75,
+        "monthlyChangePercent": 11.3026,
+        "spread": 0.5,
+        "spreadPct": 0.065,
+        "weeklyChangePercent": -4.6964
       },
       "regime": {
         "direction": "bearish",
-        "durationHours": 4.6,
-        "netChangePercent": -0.4233
+        "durationHours": 5.5,
+        "netChangePercent": 0.8396
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.125,
+        "netSentimentScore": 0.2393,
         "recent24h": {
-          "bearish": 27,
-          "bullish": 42,
-          "mixed": 9,
-          "neutral": 40,
-          "total": 120,
-          "unclear": 2
+          "bearish": 21,
+          "bullish": 49,
+          "mixed": 8,
+          "neutral": 38,
+          "total": 117,
+          "unclear": 1
         },
-        "totalStories": 120
+        "totalStories": 117
       },
-      "snapshotId": "snap_mu_1130_20261223T195144Z",
+      "snapshotId": "snap_mu_1130_20261223T235121Z",
       "technicals": {
-        "adx14": 11.53,
-        "atr14": 5.2911,
-        "atrPct": 0.6877,
-        "ema20": 767.792,
-        "ema50": 768.4773,
+        "adx14": 11.18,
+        "atr14": 5.0611,
+        "atrPct": 0.6584,
+        "ema20": 769.0314,
+        "ema50": 768.9596,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bearish",
-        "nearestResistance": 777.3216,
-        "nearestSupport": 761.4484,
-        "rsi14": 53.54,
-        "rvol": 0.89,
-        "sma200": 775.1685,
+        "nearestResistance": 771.355,
+        "nearestSupport": 761.1584,
+        "rsi14": 48.38,
+        "rvol": 0.2,
+        "sma200": 773.1255,
         "timeframe": "15m",
         "trendAlignment": "bearish"
       },
@@ -1520,41 +1520,41 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 200.0,
         "suggestedLeverage": 1,
-        "suggestedStopLossRate": 756.16,
-        "suggestedTakeProfitRate": 787.9
+        "suggestedStopLossRate": 756.1,
+        "suggestedTakeProfitRate": 786.46
       }
     },
     "NVDA": {
       "benchmarks": {
         "brent": {
-          "changePercent": 3.1757,
-          "price": 139.215,
+          "changePercent": 4.3578,
+          "price": 140.81,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0934,
+        "priceDivergencePct": 0.2557,
         "primary": {
-          "changePercent": 3.1757,
-          "price": 139.215,
+          "changePercent": 4.3578,
+          "price": 140.81,
           "sentiment": "bullish",
           "symbol": "NVDA"
         },
         "secondary": {
-          "changePercent": 3.1757,
-          "price": 139.215,
+          "changePercent": 4.3578,
+          "price": 140.81,
           "sentiment": "bullish",
           "symbol": "NVDA"
         },
         "wti": {
-          "changePercent": 3.1757,
-          "price": 139.215,
+          "changePercent": 4.3578,
+          "price": 140.81,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1137,
@@ -1562,95 +1562,95 @@
         "symbol": "NVDA"
       },
       "quote": {
-        "ask": 139.35,
-        "bid": 139.34,
-        "dailyChangePercent": 3.2721,
-        "mid": 139.345,
-        "monthlyChangePercent": -8.6562,
-        "spread": 0.01,
-        "spreadPct": 0.0072,
-        "weeklyChangePercent": -1.3277
+        "ask": 141.24,
+        "bid": 141.1,
+        "dailyChangePercent": 0.206,
+        "mid": 141.17,
+        "monthlyChangePercent": -7.5057,
+        "spread": 0.14,
+        "spreadPct": 0.0991,
+        "weeklyChangePercent": -0.085
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 5.03,
-        "netChangePercent": 2.2549
+        "durationHours": 5.53,
+        "netChangePercent": 3.7886
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.1342,
+        "netSentimentScore": -0.0059,
         "recent24h": {
-          "bearish": 119,
-          "bullish": 70,
-          "mixed": 15,
-          "neutral": 154,
-          "total": 365,
+          "bearish": 87,
+          "bullish": 85,
+          "mixed": 17,
+          "neutral": 143,
+          "total": 339,
           "unclear": 7
         },
-        "totalStories": 365
+        "totalStories": 339
       },
-      "snapshotId": "snap_nvda_1137_20261223T195144Z",
+      "snapshotId": "snap_nvda_1137_20261223T235121Z",
       "technicals": {
-        "adx14": 36.31,
-        "atr14": 0.8812,
-        "atrPct": 0.6324,
-        "ema20": 137.6587,
-        "ema50": 136.4392,
+        "adx14": 45.95,
+        "atr14": 0.8805,
+        "atrPct": 0.6237,
+        "ema20": 140.1854,
+        "ema50": 138.4729,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 139.38,
-        "nearestSupport": 138.0232,
-        "rsi14": 70.98,
-        "rvol": 0.8,
-        "sma200": 136.5707,
+        "nearestResistance": 141.33,
+        "nearestSupport": 139.8493,
+        "rsi14": 67.14,
+        "rvol": 0.2,
+        "sma200": 136.5226,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
-        "action": "hold",
+        "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.12,
-        "direction": "neutral",
+        "convictionScore": 0.4,
+        "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 200.0,
-        "suggestedLeverage": 1,
-        "suggestedStopLossRate": 137.14,
-        "suggestedTakeProfitRate": 142.43
+        "suggestedAmountUsd": 350.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 139.04,
+        "suggestedTakeProfitRate": 144.32
       }
     },
     "OIL": {
       "benchmarks": {
         "brent": {
-          "changePercent": -3.1202,
-          "price": 88.49,
+          "changePercent": -0.0791,
+          "price": 88.38,
           "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "HIGH",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0984,
+        "priceDivergencePct": 0.1293,
         "primary": {
-          "changePercent": -3.5689,
-          "price": 81.33,
+          "changePercent": -0.1107,
+          "price": 81.2,
           "sentiment": "bearish",
           "symbol": "CL=F"
         },
         "secondary": {
-          "changePercent": -3.1202,
-          "price": 88.49,
+          "changePercent": -0.0791,
+          "price": 88.38,
           "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "wti": {
-          "changePercent": -3.5689,
-          "price": 81.33,
+          "changePercent": -0.1107,
+          "price": 81.2,
           "sentiment": "bearish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "commodities",
         "instrumentId": 17,
@@ -1658,95 +1658,95 @@
         "symbol": "OIL"
       },
       "quote": {
-        "ask": 81.26,
-        "bid": 81.24,
-        "dailyChangePercent": -3.765,
-        "mid": 81.25,
-        "monthlyChangePercent": -1.1656,
-        "spread": 0.02,
-        "spreadPct": 0.0246,
-        "weeklyChangePercent": 0.1628
+        "ask": 81.1,
+        "bid": 81.09,
+        "dailyChangePercent": -0.0234,
+        "mid": 81.095,
+        "monthlyChangePercent": -1.3493,
+        "spread": 0.01,
+        "spreadPct": 0.0123,
+        "weeklyChangePercent": -0.0234
       },
       "regime": {
         "direction": "bearish",
-        "durationHours": 9.0,
-        "netChangePercent": -0.5503
+        "durationHours": 2.66,
+        "netChangePercent": -0.2825
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.2455,
+        "netSentimentScore": -0.3218,
         "recent24h": {
-          "bearish": 75,
-          "bullish": 34,
+          "bearish": 84,
+          "bullish": 28,
           "mixed": 4,
-          "neutral": 53,
-          "total": 167,
+          "neutral": 57,
+          "total": 174,
           "unclear": 1
         },
-        "totalStories": 167
+        "totalStories": 174
       },
-      "snapshotId": "snap_oil_17_20261223T195144Z",
+      "snapshotId": "snap_oil_17_20261223T235121Z",
       "technicals": {
-        "adx14": 24.74,
-        "atr14": 0.4469,
+        "adx14": 19.8,
+        "atr14": 0.446,
         "atrPct": 0.55,
-        "ema20": 81.2304,
-        "ema50": 81.6913,
+        "ema20": 81.1651,
+        "ema50": 81.4858,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bearish",
-        "nearestResistance": 81.9203,
+        "nearestResistance": 81.764,
         "nearestSupport": 80.67,
-        "rsi14": 47.81,
-        "rvol": 1.24,
-        "sma200": 82.5025,
+        "rsi14": 44.48,
+        "rvol": 0.51,
+        "sma200": 82.4976,
         "timeframe": "15m",
         "trendAlignment": "bearish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.9048,
+        "convictionScore": 0.981,
         "direction": "sellShort",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 5,
-        "suggestedStopLossRate": 82.36,
-        "suggestedTakeProfitRate": 79.01
+        "suggestedStopLossRate": 82.2,
+        "suggestedTakeProfitRate": 78.86
       }
     },
     "ORCL": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.2287,
-          "price": 118.33,
-          "sentiment": "bullish",
+          "changePercent": -0.2033,
+          "price": 117.82,
+          "sentiment": "bearish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0465,
+        "priceDivergencePct": 0.853,
         "primary": {
-          "changePercent": 0.2287,
-          "price": 118.33,
-          "sentiment": "bullish",
+          "changePercent": -0.2033,
+          "price": 117.82,
+          "sentiment": "bearish",
           "symbol": "ORCL"
         },
         "secondary": {
-          "changePercent": 0.2287,
-          "price": 118.33,
-          "sentiment": "bullish",
+          "changePercent": -0.2033,
+          "price": 117.82,
+          "sentiment": "bearish",
           "symbol": "ORCL"
         },
         "wti": {
-          "changePercent": 0.2287,
-          "price": 118.33,
-          "sentiment": "bullish",
+          "changePercent": -0.2033,
+          "price": 117.82,
+          "sentiment": "bearish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1135,
@@ -1754,95 +1754,95 @@
         "symbol": "ORCL"
       },
       "quote": {
-        "ask": 118.29,
-        "bid": 118.26,
-        "dailyChangePercent": 0.1694,
-        "mid": 118.275,
-        "monthlyChangePercent": 7.0808,
-        "spread": 0.03,
-        "spreadPct": 0.0254,
-        "weeklyChangePercent": -1.8263
+        "ask": 118.99,
+        "bid": 118.66,
+        "dailyChangePercent": 0.713,
+        "mid": 118.825,
+        "monthlyChangePercent": 7.443,
+        "spread": 0.33,
+        "spreadPct": 0.2773,
+        "weeklyChangePercent": -1.4943
       },
       "regime": {
-        "direction": "bullish",
-        "durationHours": 0.52,
-        "netChangePercent": 0.1863
+        "direction": "bearish",
+        "durationHours": 0.22,
+        "netChangePercent": -0.0255
       },
       "sentiment": {
-        "assessmentProvider": "copilot_llm",
+        "assessmentProvider": "antigravity_lesser_llm",
         "dominantDirection": "bearish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.1074,
+        "netSentimentScore": -0.053,
         "recent24h": {
-          "bearish": 27,
+          "bearish": 21,
           "bullish": 14,
           "mixed": 1,
-          "neutral": 76,
-          "total": 121,
+          "neutral": 93,
+          "total": 135,
           "unclear": 3
         },
-        "totalStories": 121
+        "totalStories": 135
       },
-      "snapshotId": "snap_orcl_1135_20261223T195144Z",
+      "snapshotId": "snap_orcl_1135_20261223T235121Z",
       "technicals": {
-        "adx14": 26.92,
-        "atr14": 0.6633,
-        "atrPct": 0.5608,
-        "ema20": 117.7214,
-        "ema50": 117.6688,
+        "adx14": 20.56,
+        "atr14": 0.646,
+        "atrPct": 0.5437,
+        "ema20": 118.2945,
+        "ema50": 118.0008,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 118.4,
+        "nearestResistance": 119.06,
         "nearestSupport": 118.06,
-        "rsi14": 62.41,
-        "rvol": 0.61,
-        "sma200": 118.4087,
+        "rsi14": 62.22,
+        "rvol": 0.25,
+        "sma200": 118.1835,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
-        "action": "hold",
-        "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.12,
-        "direction": "neutral",
+        "action": "open",
+        "assessmentProvider": "antigravity_lesser_llm",
+        "convictionScore": 0.8848,
+        "direction": "sellShort",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 200.0,
-        "suggestedLeverage": 1,
-        "suggestedStopLossRate": 116.62,
-        "suggestedTakeProfitRate": 120.6
+        "suggestedAmountUsd": 500.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 120.27,
+        "suggestedTakeProfitRate": 116.4
       }
     },
     "PLTR": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.6561,
-          "price": 207.1,
+          "changePercent": 1.0109,
+          "price": 207.83,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "HIGH",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0338,
+        "priceDivergencePct": 0.2574,
         "primary": {
-          "changePercent": 0.6561,
-          "price": 207.1,
+          "changePercent": 1.0109,
+          "price": 207.83,
           "sentiment": "bullish",
           "symbol": "PLTR"
         },
         "secondary": {
-          "changePercent": 0.6561,
-          "price": 207.1,
+          "changePercent": 1.0109,
+          "price": 207.83,
           "sentiment": "bullish",
           "symbol": "PLTR"
         },
         "wti": {
-          "changePercent": 0.6561,
-          "price": 207.1,
+          "changePercent": 1.0109,
+          "price": 207.83,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 7991,
@@ -1850,95 +1850,95 @@
         "symbol": "PLTR"
       },
       "quote": {
-        "ask": 207.19,
-        "bid": 207.15,
-        "dailyChangePercent": 0.6804,
-        "mid": 207.17,
-        "monthlyChangePercent": 23.018,
-        "spread": 0.04,
-        "spreadPct": 0.0193,
-        "weeklyChangePercent": 1.4149
+        "ask": 207.56,
+        "bid": 207.03,
+        "dailyChangePercent": -0.3849,
+        "mid": 207.295,
+        "monthlyChangePercent": 22.9467,
+        "spread": 0.53,
+        "spreadPct": 0.2553,
+        "weeklyChangePercent": 1.3561
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 4.35,
-        "netChangePercent": 0.5291
+        "durationHours": 5.5,
+        "netChangePercent": 0.8835
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
-        "dominantDirection": "bearish",
+        "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": -0.0112,
+        "netSentimentScore": 0.0204,
         "recent24h": {
-          "bearish": 17,
+          "bearish": 14,
           "bullish": 16,
           "mixed": 3,
-          "neutral": 52,
-          "total": 89,
+          "neutral": 64,
+          "total": 98,
           "unclear": 1
         },
-        "totalStories": 89
+        "totalStories": 98
       },
-      "snapshotId": "snap_pltr_7991_20261223T195144Z",
+      "snapshotId": "snap_pltr_7991_20261223T235121Z",
       "technicals": {
-        "adx14": 16.3,
-        "atr14": 0.9136,
-        "atrPct": 0.441,
-        "ema20": 207.0713,
-        "ema50": 206.1809,
+        "adx14": 10.62,
+        "atr14": 0.8742,
+        "atrPct": 0.4217,
+        "ema20": 207.2979,
+        "ema50": 206.7597,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
         "nearestResistance": 208.25,
-        "nearestSupport": 205.7995,
-        "rsi14": 54.7,
-        "rvol": 0.72,
-        "sma200": 204.8813,
+        "nearestSupport": 205.9837,
+        "rsi14": 46.96,
+        "rvol": 0.2,
+        "sma200": 204.8537,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.968,
+        "convictionScore": 0.9619,
         "direction": "buy",
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 204.91,
-        "suggestedTakeProfitRate": 210.39
+        "suggestedStopLossRate": 205.37,
+        "suggestedTakeProfitRate": 210.62
       }
     },
     "QCOM": {
       "benchmarks": {
         "brent": {
-          "changePercent": 0.4512,
-          "price": 162.52,
+          "changePercent": 1.4834,
+          "price": 164.19,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0308,
+        "priceDivergencePct": 0.0426,
         "primary": {
-          "changePercent": 0.4512,
-          "price": 162.52,
+          "changePercent": 1.4834,
+          "price": 164.19,
           "sentiment": "bullish",
           "symbol": "QCOM"
         },
         "secondary": {
-          "changePercent": 0.4512,
-          "price": 162.52,
+          "changePercent": 1.4834,
+          "price": 164.19,
           "sentiment": "bullish",
           "symbol": "QCOM"
         },
         "wti": {
-          "changePercent": 0.4512,
-          "price": 162.52,
+          "changePercent": 1.4834,
+          "price": 164.19,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 1485,
@@ -1946,95 +1946,95 @@
         "symbol": "QCOM"
       },
       "quote": {
-        "ask": 162.6,
-        "bid": 162.54,
-        "dailyChangePercent": 0.4883,
-        "mid": 162.57,
-        "monthlyChangePercent": -4.7736,
-        "spread": 0.06,
-        "spreadPct": 0.0369,
-        "weeklyChangePercent": -3.7134
+        "ask": 164.45,
+        "bid": 164.07,
+        "dailyChangePercent": -0.0731,
+        "mid": 164.26,
+        "monthlyChangePercent": -3.9009,
+        "spread": 0.38,
+        "spreadPct": 0.2311,
+        "weeklyChangePercent": -2.8309
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 4.21,
-        "netChangePercent": 0.2715
+        "durationHours": 5.37,
+        "netChangePercent": 1.3018
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "bullish",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0256,
+        "netSentimentScore": 0.15,
         "recent24h": {
-          "bearish": 5,
-          "bullish": 6,
-          "mixed": 2,
-          "neutral": 26,
-          "total": 39,
+          "bearish": 2,
+          "bullish": 8,
+          "mixed": 1,
+          "neutral": 29,
+          "total": 40,
           "unclear": 0
         },
-        "totalStories": 39
+        "totalStories": 40
       },
-      "snapshotId": "snap_qcom_1485_20261223T195144Z",
+      "snapshotId": "snap_qcom_1485_20261223T235121Z",
       "technicals": {
-        "adx14": 29.84,
-        "atr14": 0.7915,
-        "atrPct": 0.4869,
-        "ema20": 162.2771,
-        "ema50": 161.5783,
+        "adx14": 33.9,
+        "atr14": 0.7789,
+        "atrPct": 0.4742,
+        "ema20": 163.7214,
+        "ema50": 162.7244,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 163.7572,
-        "nearestSupport": 161.79,
-        "rsi14": 55.47,
-        "rvol": 0.47,
-        "sma200": 161.3983,
+        "nearestResistance": 164.73,
+        "nearestSupport": 163.0917,
+        "rsi14": 58.78,
+        "rvol": 2.14,
+        "sma200": 161.3938,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
       "upstreamSignal": {
         "action": "open",
         "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.4043,
+        "convictionScore": 0.8958,
         "direction": "buy",
         "isFallbackSentiment": false,
-        "suggestedAmountUsd": 350.0,
+        "suggestedAmountUsd": 500.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 160.62,
-        "suggestedTakeProfitRate": 165.37
+        "suggestedStopLossRate": 162.5,
+        "suggestedTakeProfitRate": 167.18
       }
     },
     "SHOP": {
       "benchmarks": {
         "brent": {
-          "changePercent": 1.0653,
-          "price": 177.885,
+          "changePercent": 1.4033,
+          "price": 178.48,
           "sentiment": "bullish",
           "symbol": "BZ=F"
         },
         "eventRiskFlag": "MEDIUM",
         "isWeekendClosed": false,
-        "priceDivergencePct": 0.0084,
+        "priceDivergencePct": 0.0504,
         "primary": {
-          "changePercent": 1.0653,
-          "price": 177.885,
+          "changePercent": 1.4033,
+          "price": 178.48,
           "sentiment": "bullish",
           "symbol": "SHOP"
         },
         "secondary": {
-          "changePercent": 1.0653,
-          "price": 177.885,
+          "changePercent": 1.4033,
+          "price": 178.48,
           "sentiment": "bullish",
           "symbol": "SHOP"
         },
         "wti": {
-          "changePercent": 1.0653,
-          "price": 177.885,
+          "changePercent": 1.4033,
+          "price": 178.48,
           "sentiment": "bullish",
           "symbol": "CL=F"
         }
       },
-      "capturedAt": "2026-12-23T19:51:44Z",
+      "capturedAt": "2026-12-23T23:51:21Z",
       "instrument": {
         "assetClass": "stocks",
         "instrumentId": 4148,
@@ -2042,49 +2042,145 @@
         "symbol": "SHOP"
       },
       "quote": {
-        "ask": 177.95,
-        "bid": 177.85,
-        "dailyChangePercent": 1.0738,
-        "mid": 177.9,
-        "monthlyChangePercent": 29.9868,
-        "spread": 0.1,
-        "spreadPct": 0.0562,
-        "weeklyChangePercent": 7.3562
+        "ask": 178.77,
+        "bid": 178.01,
+        "dailyChangePercent": -0.2633,
+        "mid": 178.39,
+        "monthlyChangePercent": 30.0672,
+        "spread": 0.76,
+        "spreadPct": 0.4251,
+        "weeklyChangePercent": 7.4226
       },
       "regime": {
         "direction": "bullish",
-        "durationHours": 4.21,
-        "netChangePercent": 1.028
+        "durationHours": 5.37,
+        "netChangePercent": 1.3659
       },
       "sentiment": {
         "assessmentProvider": "copilot_llm",
         "dominantDirection": "neutral",
         "isFallbackSentiment": false,
-        "netSentimentScore": 0.0,
+        "netSentimentScore": 0.0116,
         "recent24h": {
-          "bearish": 4,
+          "bearish": 3,
           "bullish": 4,
           "mixed": 0,
-          "neutral": 70,
-          "total": 79,
+          "neutral": 78,
+          "total": 86,
           "unclear": 1
         },
-        "totalStories": 79
+        "totalStories": 86
       },
-      "snapshotId": "snap_shop_4148_20261223T195144Z",
+      "snapshotId": "snap_shop_4148_20261223T235121Z",
       "technicals": {
-        "adx14": 21.1,
-        "atr14": 1.2053,
-        "atrPct": 0.6775,
-        "ema20": 177.3099,
-        "ema50": 176.029,
+        "adx14": 22.97,
+        "atr14": 1.1512,
+        "atrPct": 0.6453,
+        "ema20": 177.7115,
+        "ema50": 176.8635,
         "htfTimeframe": "4h",
         "htfTrendAlignment": "bullish",
-        "nearestResistance": 178.35,
-        "nearestSupport": 176.0921,
-        "rsi14": 59.99,
-        "rvol": 0.76,
-        "sma200": 173.6009,
+        "nearestResistance": 178.925,
+        "nearestSupport": 176.6632,
+        "rsi14": 58.49,
+        "rvol": 0.2,
+        "sma200": 174.0676,
+        "timeframe": "15m",
+        "trendAlignment": "bullish"
+      },
+      "upstreamSignal": {
+        "action": "open",
+        "assessmentProvider": "copilot_llm",
+        "convictionScore": 0.9466,
+        "direction": "buy",
+        "isFallbackSentiment": false,
+        "suggestedAmountUsd": 500.0,
+        "suggestedLeverage": 2,
+        "suggestedStopLossRate": 175.89,
+        "suggestedTakeProfitRate": 182.8
+      }
+    },
+    "TXN": {
+      "benchmarks": {
+        "brent": {
+          "changePercent": 0.6304,
+          "price": 293.7,
+          "sentiment": "bullish",
+          "symbol": "BZ=F"
+        },
+        "eventRiskFlag": "MEDIUM",
+        "isWeekendClosed": false,
+        "priceDivergencePct": 0.3711,
+        "primary": {
+          "changePercent": 0.6304,
+          "price": 293.7,
+          "sentiment": "bullish",
+          "symbol": "TXN"
+        },
+        "secondary": {
+          "changePercent": 0.6304,
+          "price": 293.7,
+          "sentiment": "bullish",
+          "symbol": "TXN"
+        },
+        "wti": {
+          "changePercent": 0.6304,
+          "price": 293.7,
+          "sentiment": "bullish",
+          "symbol": "CL=F"
+        }
+      },
+      "capturedAt": "2026-12-23T23:51:21Z",
+      "instrument": {
+        "assetClass": "stocks",
+        "instrumentId": 1634,
+        "name": "Texas Instruments Inc",
+        "symbol": "TXN"
+      },
+      "quote": {
+        "ask": 295.65,
+        "bid": 293.93,
+        "dailyChangePercent": 0.0783,
+        "mid": 294.79,
+        "monthlyChangePercent": 3.3364,
+        "spread": 1.72,
+        "spreadPct": 0.5818,
+        "weeklyChangePercent": -1.9907
+      },
+      "regime": {
+        "direction": "bullish",
+        "durationHours": 1.0,
+        "netChangePercent": 0.6184
+      },
+      "sentiment": {
+        "assessmentProvider": "copilot_llm",
+        "dominantDirection": "neutral",
+        "isFallbackSentiment": false,
+        "netSentimentScore": -0.0833,
+        "recent24h": {
+          "bearish": 3,
+          "bullish": 1,
+          "mixed": 1,
+          "neutral": 19,
+          "total": 24,
+          "unclear": 0
+        },
+        "totalStories": 24
+      },
+      "snapshotId": "snap_txn_1634_20261223T235121Z",
+      "technicals": {
+        "adx14": 22.26,
+        "atr14": 1.8456,
+        "atrPct": 0.6261,
+        "ema20": 293.1568,
+        "ema50": 291.4765,
+        "htfTimeframe": "4h",
+        "htfTrendAlignment": "bullish",
+        "nearestResistance": 295.07,
+        "nearestSupport": 292.0216,
+        "rsi14": 65.96,
+        "rvol": 0.2,
+        "sma200": 290.4173,
         "timeframe": "15m",
         "trendAlignment": "bullish"
       },
@@ -2096,104 +2192,8 @@
         "isFallbackSentiment": false,
         "suggestedAmountUsd": 350.0,
         "suggestedLeverage": 2,
-        "suggestedStopLossRate": 174.94,
-        "suggestedTakeProfitRate": 182.17
-      }
-    },
-    "TXN": {
-      "benchmarks": {
-        "brent": {
-          "changePercent": -0.0463,
-          "price": 291.725,
-          "sentiment": "bearish",
-          "symbol": "BZ=F"
-        },
-        "eventRiskFlag": "MEDIUM",
-        "isWeekendClosed": false,
-        "priceDivergencePct": 0.0497,
-        "primary": {
-          "changePercent": -0.0463,
-          "price": 291.725,
-          "sentiment": "bearish",
-          "symbol": "TXN"
-        },
-        "secondary": {
-          "changePercent": -0.0463,
-          "price": 291.725,
-          "sentiment": "bearish",
-          "symbol": "TXN"
-        },
-        "wti": {
-          "changePercent": -0.0463,
-          "price": 291.725,
-          "sentiment": "bearish",
-          "symbol": "CL=F"
-        }
-      },
-      "capturedAt": "2026-12-23T19:51:44Z",
-      "instrument": {
-        "assetClass": "stocks",
-        "instrumentId": 1634,
-        "name": "Texas Instruments Inc",
-        "symbol": "TXN"
-      },
-      "quote": {
-        "ask": 291.94,
-        "bid": 291.8,
-        "dailyChangePercent": -0.0206,
-        "mid": 291.87,
-        "monthlyChangePercent": 2.5875,
-        "spread": 0.14,
-        "spreadPct": 0.048,
-        "weeklyChangePercent": -2.7009
-      },
-      "regime": {
-        "direction": "bearish",
-        "durationHours": 1.01,
-        "netChangePercent": -0.0388
-      },
-      "sentiment": {
-        "assessmentProvider": "copilot_llm",
-        "dominantDirection": "neutral",
-        "isFallbackSentiment": false,
-        "netSentimentScore": -0.1034,
-        "recent24h": {
-          "bearish": 4,
-          "bullish": 1,
-          "mixed": 1,
-          "neutral": 23,
-          "total": 29,
-          "unclear": 0
-        },
-        "totalStories": 29
-      },
-      "snapshotId": "snap_txn_1634_20261223T195144Z",
-      "technicals": {
-        "adx14": 19.48,
-        "atr14": 1.8904,
-        "atrPct": 0.6477,
-        "ema20": 290.7366,
-        "ema50": 289.5847,
-        "htfTimeframe": "4h",
-        "htfTrendAlignment": "bullish",
-        "nearestResistance": 291.97,
-        "nearestSupport": 291.86,
-        "rsi14": 60.39,
-        "rvol": 0.65,
-        "sma200": 290.562,
-        "timeframe": "15m",
-        "trendAlignment": "bullish"
-      },
-      "upstreamSignal": {
-        "action": "open",
-        "assessmentProvider": "copilot_llm",
-        "convictionScore": 0.4,
-        "direction": "sellShort",
-        "isFallbackSentiment": false,
-        "suggestedAmountUsd": 350.0,
-        "suggestedLeverage": 2,
-        "suggestedStopLossRate": 296.53,
-        "suggestedTakeProfitRate": 285.18
+        "suggestedStopLossRate": 291.04,
+        "suggestedTakeProfitRate": 302.11
       }
     }
   },
@@ -2201,12 +2201,12 @@
   "upstreamSignal": {
     "action": "open",
     "assessmentProvider": "copilot_llm",
-    "convictionScore": 0.9048,
+    "convictionScore": 0.981,
     "direction": "sellShort",
     "isFallbackSentiment": false,
     "suggestedAmountUsd": 500.0,
     "suggestedLeverage": 5,
-    "suggestedStopLossRate": 82.36,
-    "suggestedTakeProfitRate": 79.01
+    "suggestedStopLossRate": 82.2,
+    "suggestedTakeProfitRate": 78.86
   }
 }
